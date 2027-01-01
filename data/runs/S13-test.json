@@ -1,0 +1,157 @@
+{
+ "id": "S13-test",
+ "test": true,
+ "sprintId": "S13",
+ "createdAt": "2026-12-29",
+ "promptVersion": null,
+ "model": null,
+ "steps": {
+  "sprint_analyst": {
+   "status": "ok",
+   "recordIds": [
+    "S13:KES-124",
+    "S13:GOAL",
+    "S13:KES-123",
+    "S13:KES-128",
+    "S13:KES-120",
+    "S13:KES-117",
+    "S13:KES-123#c1",
+    "S13:KES-119",
+    "S13:KES-122",
+    "S13:KES-118",
+    "S13:KES-121"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "goal",
+      "title": "Drivers can see booked pickups",
+      "observation": "KES-118, the story behind the goal, is Done.",
+      "interpretation": "The sprint goal looks met.",
+      "suggestion": null,
+      "sources": [
+       {
+        "id": "S13:KES-118",
+        "quote": "Show booked pickups in the driver route view"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "risk_detector": {
+   "status": "ok",
+   "recordIds": [
+    "S13:GOAL",
+    "S13:KES-128#c1",
+    "S13:KES-121",
+    "S13:KES-120",
+    "S13:KES-124"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "dependency",
+      "title": "The address contract is waiting",
+      "observation": "KES-128 waits for the address team to confirm a format.",
+      "interpretation": "Later work on addresses may be held up.",
+      "suggestion": "Ask when an answer is expected.",
+      "sources": [
+       {
+        "id": "S13:KES-128#c1",
+        "quote": "Waiting for the address team to confirm"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "team_dynamics": {
+   "status": "ok",
+   "recordIds": [
+    "S13:GOAL",
+    "S13:KES-117#c1",
+    "S13:KES-128",
+    "S13:KES-119",
+    "S13:KES-117",
+    "S13:KES-122",
+    "S13:KES-123",
+    "S13:KES-120",
+    "S13:KES-118",
+    "S13:KES-121",
+    "S13:KES-124"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "handover",
+      "title": "The regression tests were paused",
+      "observation": "KES-117 was paused for the route view work.",
+      "interpretation": "Test work may keep giving way to new features.",
+      "suggestion": null,
+      "sources": [
+       {
+        "id": "S13:KES-117#c1",
+        "quote": "Paused again because the route view work took priority"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "process_advisor": {
+   "status": "ok",
+   "recordIds": [
+    "S13:GOAL",
+    "S13:KES-117",
+    "S13:KES-123#c1"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "decision",
+      "title": "Get depot feedback on route order",
+      "observation": "KES-123 was dropped until there is depot feedback.",
+      "interpretation": "The story may return once the feedback is in.",
+      "suggestion": "Agree who collects the feedback.",
+      "sources": [
+       {
+        "id": "S13:KES-123#c1",
+        "quote": "We need depot feedback before we continue"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "coordinator": {
+   "status": "ok",
+   "output": {
+    "summary": "The goal looks met. The address contract and the regression tests are still open.",
+    "overlaps": [],
+    "tensions": [
+     {
+      "findingIds": [
+       "sprint_analyst-1",
+       "team_dynamics-1"
+      ],
+      "note": "The goal looks met, but the tests were paused to get there."
+     }
+    ],
+    "questions": [
+     "Who follows up with the address team?"
+    ],
+    "limits": [
+     "The analysts could not see the depot feedback."
+    ]
+   }
+  },
+  "single": {
+   "status": "not_run"
+  }
+ }
+}

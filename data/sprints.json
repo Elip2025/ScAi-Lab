@@ -1,0 +1,535 @@
+{
+ "notice": "Fictional data written for ScAi Lab. No real company, team, person or sprint.",
+ "team": "Team Kestrel",
+ "product": "Lumen Parcel (fictional pickup app)",
+ "sprints": [
+  {
+   "id": "S12",
+   "name": "Sprint 12",
+   "goal": "Customers can book a pickup slot in the app.",
+   "lengthDays": 10,
+   "issues": [
+    {
+     "key": "KES-101",
+     "type": "Story",
+     "title": "Show free pickup slots for an address",
+     "status": "Done",
+     "points": 5,
+     "assignee": "Dev A",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "List free slots for the next five days.",
+     "comments": []
+    },
+    {
+     "key": "KES-102",
+     "type": "Story",
+     "title": "Book a pickup slot",
+     "status": "Done",
+     "points": 5,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "Customer picks a slot and gets a confirmation screen.",
+     "comments": []
+    },
+    {
+     "key": "KES-103",
+     "type": "Story",
+     "title": "Booking confirmation by email",
+     "status": "Done",
+     "points": 3,
+     "assignee": "Dev C",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-104",
+     "type": "Bug",
+     "title": "Slot list shows yesterday's date after midnight",
+     "status": "Done",
+     "points": 2,
+     "assignee": "Dev D",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev D",
+       "day": 6,
+       "text": "Fixed by using the depot time zone instead of the phone time zone."
+      }
+     ]
+    },
+    {
+     "key": "KES-105",
+     "type": "Task",
+     "title": "Measure slot search response time",
+     "status": "Done",
+     "points": 2,
+     "assignee": "Dev A",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-106",
+     "type": "Story",
+     "title": "Save a favourite pickup address",
+     "status": "To Do",
+     "points": 3,
+     "assignee": "Dev C",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Product Owner",
+       "day": 8,
+       "text": "Not needed for the sprint goal. Move it back to the backlog."
+      }
+     ]
+    },
+    {
+     "key": "KES-107",
+     "type": "Task",
+     "title": "Update the privacy notice for address data",
+     "status": "Done",
+     "points": 1,
+     "assignee": "Dev D",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-108",
+     "type": "Task",
+     "title": "Set up error alerts for the booking service",
+     "status": "Done",
+     "points": 2,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-117",
+     "type": "Task",
+     "title": "Automated regression tests for booking",
+     "status": "In Progress",
+     "points": 5,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev B",
+       "day": 9,
+       "text": "Only the happy path is covered. I need more time for cancelled bookings."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "name": "Sprint 13",
+   "goal": "Drivers see pickup slots in their route view.",
+   "lengthDays": 10,
+   "issues": [
+    {
+     "key": "KES-117",
+     "type": "Task",
+     "title": "Automated regression tests for booking",
+     "status": "In Progress",
+     "points": 5,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": "S12",
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev B",
+       "day": 7,
+       "text": "Paused again because the route view work took priority."
+      }
+     ]
+    },
+    {
+     "key": "KES-118",
+     "type": "Story",
+     "title": "Show booked pickups in the driver route view",
+     "status": "Done",
+     "points": 8,
+     "assignee": "Dev A",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-119",
+     "type": "Story",
+     "title": "Driver marks a pickup as collected",
+     "status": "Done",
+     "points": 5,
+     "assignee": "Dev C",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-120",
+     "type": "Bug",
+     "title": "Route view crashes with more than 40 stops",
+     "status": "Done",
+     "points": 3,
+     "assignee": "Dev D",
+     "addedAfterStart": true,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev D",
+       "day": 5,
+       "text": "Found in the depot pilot. The list now loads in pages."
+      }
+     ]
+    },
+    {
+     "key": "KES-121",
+     "type": "Story",
+     "title": "Driver sees customer pickup notes",
+     "status": "Done",
+     "points": 3,
+     "assignee": "Dev C",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-122",
+     "type": "Task",
+     "title": "Write a depot onboarding guide",
+     "status": "Done",
+     "points": 2,
+     "assignee": "Dev D",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-123",
+     "type": "Story",
+     "title": "Optimise route order by slot time",
+     "status": "To Do",
+     "points": 8,
+     "assignee": "Dev A",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Product Owner",
+       "day": 9,
+       "text": "Dropped from this sprint. We need depot feedback before we continue."
+      }
+     ]
+    },
+    {
+     "key": "KES-124",
+     "type": "Bug",
+     "title": "Pickup note is cut off after 80 characters",
+     "status": "Done",
+     "points": 1,
+     "assignee": "Dev C",
+     "addedAfterStart": true,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-128",
+     "type": "Task",
+     "title": "Agree the address service contract",
+     "status": "In Progress",
+     "points": 3,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev B",
+       "day": 8,
+       "text": "Waiting for the address team to confirm the new response format."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "name": "Sprint 14",
+   "goal": "Customers can reschedule a pickup without calling support.",
+   "lengthDays": 10,
+   "issues": [
+    {
+     "key": "KES-117",
+     "type": "Task",
+     "title": "Automated regression tests for booking",
+     "status": "In Progress",
+     "points": 5,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": "S13",
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev B",
+       "day": 9,
+       "text": "Cancelled bookings are covered now. Rescheduled bookings are still missing."
+      }
+     ]
+    },
+    {
+     "key": "KES-128",
+     "type": "Task",
+     "title": "Agree the address service contract",
+     "status": "Blocked",
+     "points": 3,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": "S13",
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev B",
+       "day": 4,
+       "text": "The address team has not confirmed the response format. No date given."
+      },
+      {
+       "id": "c2",
+       "author": "Scrum Master",
+       "day": 8,
+       "text": "Escalated to the address team lead. Still no answer."
+      }
+     ]
+    },
+    {
+     "key": "KES-130",
+     "type": "Story",
+     "title": "Show the reschedule option in the booking view",
+     "status": "Done",
+     "points": 3,
+     "assignee": "Dev A",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-131",
+     "type": "Story",
+     "title": "Reschedule a pickup to a new slot",
+     "status": "Blocked",
+     "points": 8,
+     "assignee": "Dev B",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [
+      "KES-128"
+     ],
+     "description": "Customer moves an existing booking to another free slot. Needs the new address service response.",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev B",
+       "day": 7,
+       "text": "The screen works with test data. I cannot connect it until KES-128 is agreed."
+      }
+     ]
+    },
+    {
+     "key": "KES-132",
+     "type": "Story",
+     "title": "Tell the driver when a pickup is rescheduled",
+     "status": "To Do",
+     "points": 5,
+     "assignee": "Dev C",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [
+      "KES-131"
+     ],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-133",
+     "type": "Story",
+     "title": "Reschedule confirmation screen",
+     "status": "Done",
+     "points": 3,
+     "assignee": "Dev A",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev A",
+       "day": 8,
+       "text": "Merged. The accessibility check has not been run yet."
+      }
+     ]
+    },
+    {
+     "key": "KES-134",
+     "type": "Task",
+     "title": "Text changes for the support page",
+     "status": "Done",
+     "points": 1,
+     "assignee": "Dev D",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-135",
+     "type": "Bug",
+     "title": "Refund is sent twice when a booking is cancelled twice",
+     "status": "In Progress",
+     "points": 5,
+     "assignee": "Dev D",
+     "addedAfterStart": true,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev D",
+       "day": 6,
+       "text": "Reopened. The first fix did not cover two cancellations within one second."
+      },
+      {
+       "id": "c2",
+       "author": "Product Owner",
+       "day": 7,
+       "text": "Two customers reported this. Finance wants to know when it is fixed."
+      }
+     ]
+    },
+    {
+     "key": "KES-136",
+     "type": "Story",
+     "title": "Decide the channel for reschedule messages",
+     "status": "To Do",
+     "points": 2,
+     "assignee": "Unassigned",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Product Owner",
+       "day": 5,
+       "text": "SMS or push? We need a decision from marketing and nobody owns it yet."
+      }
+     ]
+    },
+    {
+     "key": "KES-137",
+     "type": "Task",
+     "title": "Dashboard for reschedule requests",
+     "status": "Done",
+     "points": 3,
+     "assignee": "Dev C",
+     "addedAfterStart": false,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    },
+    {
+     "key": "KES-138",
+     "type": "Bug",
+     "title": "Slot colours are hard to tell apart",
+     "status": "To Do",
+     "points": null,
+     "assignee": "Dev C",
+     "addedAfterStart": true,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": [
+      {
+       "id": "c1",
+       "author": "Dev C",
+       "day": 9,
+       "text": "Not estimated yet. A tester with colour blindness reported it."
+      }
+     ]
+    },
+    {
+     "key": "KES-139",
+     "type": "Task",
+     "title": "Update the booking library",
+     "status": "Done",
+     "points": 2,
+     "assignee": "Dev D",
+     "addedAfterStart": true,
+     "carriedFrom": null,
+     "blockedBy": [],
+     "description": "",
+     "comments": []
+    }
+   ]
+  }
+ ]
+}

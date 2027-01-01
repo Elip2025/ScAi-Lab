@@ -1,0 +1,323 @@
+{
+ "id": "S14-test",
+ "test": true,
+ "sprintId": "S14",
+ "createdAt": "2026-12-29",
+ "promptVersion": null,
+ "model": null,
+ "steps": {
+  "sprint_analyst": {
+   "status": "ok",
+   "recordIds": [
+    "S14:KES-139",
+    "S14:GOAL",
+    "S14:KES-136",
+    "S14:KES-138",
+    "S14:KES-133",
+    "S14:KES-117",
+    "S14:KES-133#c1",
+    "S14:KES-135",
+    "S14:KES-132",
+    "S14:KES-128",
+    "S14:KES-137",
+    "S14:KES-130",
+    "S14:KES-134",
+    "S14:KES-131"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "goal",
+      "title": "The sprint goal is still open",
+      "observation": "KES-131, the story for rescheduling, is blocked. It needs the address service contract, and there is still no answer on that.",
+      "interpretation": "Customers may still have to call support to reschedule.",
+      "suggestion": "Tell stakeholders in the Review that the goal is open, and why.",
+      "sources": [
+       {
+        "id": "S14:KES-131",
+        "quote": "Blocked by KES-128"
+       },
+       {
+        "id": "S14:KES-128#c2",
+        "quote": "Still no answer"
+       }
+      ]
+     },
+     {
+      "kind": "scope",
+      "title": "Work was added during the sprint",
+      "observation": "3 items were added after the sprint started.",
+      "interpretation": "This may have taken time away from the goal.",
+      "suggestion": null,
+      "sources": [
+       {
+        "id": "M:S14:added_count",
+        "quote": null
+       }
+      ]
+     },
+     {
+      "kind": "progress",
+      "title": "A finished screen has an open check",
+      "observation": "KES-133 is marked Done, but its accessibility check has not been run.",
+      "interpretation": "The screen may need more work after the check.",
+      "suggestion": "Agree whether it counts as done before the check has run.",
+      "sources": [
+       {
+        "id": "S14:KES-133#c1",
+        "quote": "The accessibility check has not been run yet"
+       }
+      ]
+     }
+    ],
+    "missing": [
+     "The records do not say when the address team will answer."
+    ]
+   }
+  },
+  "risk_detector": {
+   "status": "ok",
+   "recordIds": [
+    "S14:KES-128#c2",
+    "S14:KES-133#c1",
+    "S14:KES-135#c2",
+    "S14:KES-117#c1",
+    "S14:KES-135#c1",
+    "S14:KES-128#c1",
+    "S14:KES-131#c1",
+    "S14:KES-138#c1",
+    "S14:KES-131",
+    "S14:GOAL",
+    "S14:KES-132",
+    "S14:KES-138",
+    "S14:KES-136#c1",
+    "S14:KES-128",
+    "S14:KES-135"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "dependency",
+      "title": "A chain of work waits for the address team",
+      "observation": "KES-128 waits for the address team. KES-131 waits for KES-128, and KES-132 waits for KES-131.",
+      "interpretation": "Until the address team answers, the other items in the chain may not move.",
+      "suggestion": "Ask the address team for a date before the next sprint is planned.",
+      "sources": [
+       {
+        "id": "S14:KES-128#c1",
+        "quote": "The address team has not confirmed the response format"
+       },
+       {
+        "id": "S14:KES-131",
+        "quote": "Blocked by KES-128"
+       },
+       {
+        "id": "S14:KES-132",
+        "quote": "Blocked by KES-131"
+       }
+      ]
+     },
+     {
+      "kind": "risk",
+      "title": "The double refund bug is open again",
+      "observation": "The bug was reopened after the first fix. Two customers reported it.",
+      "interpretation": "More customers may get a refund twice until it is fixed.",
+      "suggestion": "Give finance a date for the fix.",
+      "sources": [
+       {
+        "id": "S14:KES-135#c1",
+        "quote": "Reopened. The first fix did not cover two cancellations"
+       },
+       {
+        "id": "S14:KES-135#c2",
+        "quote": "Two customers reported this"
+       }
+      ]
+     },
+     {
+      "kind": "risk",
+      "title": "Finance confirmed the wrong refunds",
+      "observation": "Finance has confirmed that refunds are wrong.",
+      "interpretation": "This may affect the monthly report.",
+      "suggestion": null,
+      "sources": [
+       {
+        "id": "S14:KES-135#c2",
+        "quote": "Finance has confirmed the refunds are wrong"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "team_dynamics": {
+   "status": "ok",
+   "recordIds": [
+    "S14:GOAL",
+    "S14:KES-136#c1",
+    "S14:KES-117",
+    "S14:KES-128",
+    "S14:KES-136",
+    "S14:KES-131",
+    "S14:KES-135",
+    "S14:KES-133",
+    "S14:KES-132",
+    "S14:KES-137",
+    "S14:KES-130",
+    "S14:KES-134",
+    "S14:KES-139",
+    "S14:KES-138"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "workload",
+      "title": "Much of the open work sits together",
+      "observation": "57% of the open points are in the largest single queue.",
+      "interpretation": "The next sprint may depend on a few items moving first.",
+      "suggestion": "Look at whether some of this work can be shared.",
+      "sources": [
+       {
+        "id": "M:S14:top_open_load_share",
+        "quote": null
+       }
+      ]
+     },
+     {
+      "kind": "ownership",
+      "title": "The message channel has no owner",
+      "observation": "KES-136 is unassigned, and the comment says nobody owns the decision.",
+      "interpretation": "The story may stay open until someone takes the decision.",
+      "suggestion": null,
+      "sources": [
+       {
+        "id": "S14:KES-136#c1",
+        "quote": "nobody owns it yet"
+       }
+      ]
+     },
+     {
+      "kind": "handover",
+      "title": "The regression tests keep moving on",
+      "observation": "KES-117 was carried over again. Tests for rescheduled bookings are still missing.",
+      "interpretation": "The rescheduling work may go live with fewer tests than planned.",
+      "suggestion": null,
+      "sources": [
+       {
+        "id": "S14:KES-117#c1",
+        "quote": "Rescheduled bookings are still missing"
+       },
+       {
+        "id": "M:S14:repeat_carryover_count",
+        "quote": null
+       }
+      ]
+     }
+    ],
+    "missing": [
+     "The records do not show how the work was planned."
+    ]
+   }
+  },
+  "process_advisor": {
+   "status": "ok",
+   "recordIds": [
+    "S14:GOAL",
+    "S14:KES-133#c1",
+    "S14:KES-136#c1",
+    "S14:KES-117",
+    "S14:KES-128",
+    "S14:KES-138#c1",
+    "S14:KES-135#c2",
+    "S14:KES-128#c2",
+    "S14:KES-138",
+    "S14:KES-131",
+    "S14:KES-117#c1",
+    "S14:KES-131#c1"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "decision",
+      "title": "Choose SMS or push for messages",
+      "observation": "The channel for reschedule messages is open. It needs a decision from marketing.",
+      "interpretation": "Without a decision, the driver and customer messages may be late.",
+      "suggestion": "Invite marketing to the Review and decide there.",
+      "sources": [
+       {
+        "id": "S14:KES-136#c1",
+        "quote": "We need a decision from marketing"
+       }
+      ]
+     },
+     {
+      "kind": "follow_up",
+      "title": "Estimate the missing work",
+      "observation": "2 open items have no estimate.",
+      "interpretation": "The point totals may look smaller than the real work.",
+      "suggestion": "Estimate them before planning.",
+      "sources": [
+       {
+        "id": "S14:KES-138#c1",
+        "quote": "Not estimated yet"
+       }
+      ]
+     },
+     {
+      "kind": "practice",
+      "title": "Ask for a date when work is blocked",
+      "observation": "KES-128 was escalated, but no date was given.",
+      "interpretation": "A date may help the team plan around the block.",
+      "suggestion": "Note a date and a contact for every blocked item.",
+      "sources": [
+       {
+        "id": "S14:KES-128#c1",
+        "quote": "No date given"
+       },
+       {
+        "id": "S14:KES-128#c2",
+        "quote": "Escalated to the address team lead"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "coordinator": {
+   "status": "ok",
+   "output": {
+    "summary": "The goal is still open because rescheduling waits for the address service contract. The refund bug is open again, and nobody owns the decision on the message channel.",
+    "overlaps": [
+     {
+      "findingIds": [
+       "sprint_analyst-1",
+       "risk_detector-1"
+      ],
+      "note": "Both describe the wait for the address team."
+     },
+     {
+      "findingIds": [
+       "team_dynamics-2",
+       "process_advisor-1"
+      ],
+      "note": "Both describe the open decision on the message channel."
+     }
+    ],
+    "tensions": [],
+    "questions": [
+     "When will the address team confirm the response format?",
+     "Does KES-133 count as done before its accessibility check?",
+     "Who decides between SMS and push?"
+    ],
+    "limits": [
+     "The analysts could not see plans for the next sprint."
+    ]
+   }
+  },
+  "single": {
+   "status": "not_run"
+  }
+ }
+}

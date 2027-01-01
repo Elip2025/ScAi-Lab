@@ -1,0 +1,89 @@
+{
+ "S14": [
+  {
+   "id": "P1",
+   "fact": "The sprint goal is not met: rescheduling is blocked by the open address service contract.",
+   "groups": [
+    [
+     "S14:KES-131",
+     "S14:KES-131#c1"
+    ],
+    [
+     "S14:KES-128",
+     "S14:KES-128#c1",
+     "S14:KES-128#c2"
+    ]
+   ]
+  },
+  {
+   "id": "P2",
+   "fact": "The double-refund bug was reopened and affects customers.",
+   "groups": [
+    [
+     "S14:KES-135",
+     "S14:KES-135#c1",
+     "S14:KES-135#c2"
+    ]
+   ]
+  },
+  {
+   "id": "P3",
+   "fact": "Three items were added after the sprint started.",
+   "groups": [
+    [
+     "M:S14:added_count"
+    ]
+   ]
+  },
+  {
+   "id": "P4",
+   "fact": "Most open points sit with one person's queue.",
+   "groups": [
+    [
+     "M:S14:top_open_load_share"
+    ]
+   ]
+  },
+  {
+   "id": "P5",
+   "fact": "The regression test task has been carried over twice.",
+   "groups": [
+    [
+     "S14:KES-117",
+     "S14:KES-117#c1",
+     "M:S14:repeat_carryover_count"
+    ]
+   ]
+  },
+  {
+   "id": "P6",
+   "fact": "The confirmation screen is marked Done although its accessibility check has not been run.",
+   "groups": [
+    [
+     "S14:KES-133#c1"
+    ]
+   ]
+  },
+  {
+   "id": "P7",
+   "fact": "The message channel decision has no owner.",
+   "groups": [
+    [
+     "S14:KES-136",
+     "S14:KES-136#c1"
+    ]
+   ]
+  },
+  {
+   "id": "P8",
+   "fact": "One open item has no estimate, so point totals are incomplete.",
+   "groups": [
+    [
+     "S14:KES-138",
+     "S14:KES-138#c1",
+     "M:S14:unestimated_count"
+    ]
+   ]
+  }
+ ]
+}

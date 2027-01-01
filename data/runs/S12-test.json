@@ -1,0 +1,135 @@
+{
+ "id": "S12-test",
+ "test": true,
+ "sprintId": "S12",
+ "createdAt": "2026-12-29",
+ "promptVersion": null,
+ "model": null,
+ "steps": {
+  "sprint_analyst": {
+   "status": "ok",
+   "recordIds": [
+    "S12:GOAL",
+    "S12:KES-106",
+    "S12:KES-106#c1",
+    "S12:KES-117",
+    "S12:KES-104",
+    "S12:KES-103",
+    "S12:KES-102",
+    "S12:KES-105",
+    "S12:KES-107",
+    "S12:KES-108",
+    "S12:KES-101"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "goal",
+      "title": "Customers can book a pickup slot",
+      "observation": "KES-102 is Done. The customer picks a slot and gets a confirmation screen.",
+      "interpretation": "The sprint goal looks met.",
+      "suggestion": null,
+      "sources": [
+       {
+        "id": "S12:KES-102",
+        "quote": "Customer picks a slot and gets a confirmation screen"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "risk_detector": {
+   "status": "ok",
+   "recordIds": [
+    "S12:GOAL",
+    "S12:KES-104",
+    "S12:KES-102"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "risk",
+      "title": "Cancelled bookings have no tests yet",
+      "observation": "KES-117 covers only the happy path.",
+      "interpretation": "Errors with cancelled bookings may go unnoticed.",
+      "suggestion": "Plan time for the missing tests.",
+      "sources": [
+       {
+        "id": "S12:KES-117#c1",
+        "quote": "Only the happy path is covered"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "team_dynamics": {
+   "status": "ok",
+   "recordIds": [
+    "S12:GOAL",
+    "S12:KES-117#c1",
+    "S12:KES-117",
+    "S12:KES-103",
+    "S12:KES-104#c1",
+    "S12:KES-105",
+    "S12:KES-106",
+    "S12:KES-107",
+    "S12:KES-108",
+    "S12:KES-104",
+    "S12:KES-102",
+    "S12:KES-101"
+   ],
+   "output": {
+    "findings": [],
+    "missing": [
+     "The records do not show any handovers in this sprint."
+    ]
+   }
+  },
+  "process_advisor": {
+   "status": "ok",
+   "recordIds": [
+    "S12:GOAL",
+    "S12:KES-106#c1",
+    "S12:KES-117",
+    "S12:KES-117#c1"
+   ],
+   "output": {
+    "findings": [
+     {
+      "kind": "follow_up",
+      "title": "Move the address story to the backlog",
+      "observation": "The Product Owner says KES-106 is not needed for the goal.",
+      "interpretation": "It may distract from the next goal if it stays.",
+      "suggestion": "Move it back to the backlog.",
+      "sources": [
+       {
+        "id": "S12:KES-106#c1",
+        "quote": "Move it back to the backlog"
+       }
+      ]
+     }
+    ],
+    "missing": []
+   }
+  },
+  "coordinator": {
+   "status": "ok",
+   "output": {
+    "summary": "The goal looks met. Tests for cancelled bookings are still open.",
+    "overlaps": [],
+    "tensions": [],
+    "questions": [],
+    "limits": [
+     "The analysts could not see any customer feedback."
+    ]
+   }
+  },
+  "single": {
+   "status": "not_run"
+  }
+ }
+}
